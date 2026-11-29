@@ -1293,3 +1293,60 @@ h1 {
   outline: 3px solid #b708f7;
   outline-offset: 2px;
 }
+
+/* Footer colours and timeline bullets */
+.footer {
+  background-color: #f2f2f2;
+  color: #111827;
+  border-top: 4px solid #b708f7;
+}
+.footer a {
+  color: #111827;
+  text-decoration: none;
+}
+.footer a:hover {
+  opacity: 1;
+  color: #b708f7;
+}
+
+.timeline .timeline__list {
+  list-style: none;
+  padding: 0;
+}
+
+.timeline .timeline__list-item {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+.timeline .timeline__list-item::before {
+  content: "";
+  flex: 0 0 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: #b708f7;
+  transform: translateY(-2px);
+}
+
+.timeline .section:nth-child(even) .timeline__list {
+  align-items: flex-end;
+}
+
+.timeline .section:nth-child(even) .timeline__list-item {
+  flex-direction: row-reverse;
+  text-align: right;
+}
+
+.timeline .section:nth-child(odd) .timeline__list {
+  align-items: flex-start;
+}
+
+@media (max-width: 480px) {
+  .timeline .section:nth-child(even) .timeline__list {
+    align-items: flex-start;
+  }
+  .timeline .section:nth-child(even) .timeline__list-item {
+    flex-direction: row;
+    text-align: left;
+  }
+}

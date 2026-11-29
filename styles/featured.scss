@@ -166,3 +166,67 @@
         outline-offset: 2px;
     }
 }
+// Footer: light background so it stands apart from the dark work experience section
+.footer {
+    background-color: #f2f2f2;
+    color: $slate;
+    border-top: 4px solid $purple;
+
+    a {
+        color: $slate;
+        text-decoration: none;
+    }
+
+    a:hover {
+        opacity: 1;
+        color: $purple;
+    }
+}
+
+// Timeline lists: purple dots that sit next to the text on the same side as the timeline line
+.timeline .timeline__list {
+    list-style: none;
+    padding: 0;
+}
+
+.timeline .timeline__list-item {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+
+    &::before {
+        content: '';
+        flex: 0 0 6px;
+        height: 6px;
+        border-radius: 50%;
+        background-color: $purple;
+        transform: translateY(-2px);
+    }
+}
+
+// Left-hand entries are right-aligned, so the dot goes after the text
+.timeline .section:nth-child(even) .timeline__list {
+    align-items: flex-end;
+}
+
+.timeline .section:nth-child(even) .timeline__list-item {
+    flex-direction: row-reverse;
+    text-align: right;
+}
+
+// Right-hand entries are left-aligned, so the dot goes before the text
+.timeline .section:nth-child(odd) .timeline__list {
+    align-items: flex-start;
+}
+
+// On small phones every entry is left-aligned
+@media (max-width: 480px) {
+    .timeline .section:nth-child(even) .timeline__list {
+        align-items: flex-start;
+    }
+
+    .timeline .section:nth-child(even) .timeline__list-item {
+        flex-direction: row;
+        text-align: left;
+    }
+}
