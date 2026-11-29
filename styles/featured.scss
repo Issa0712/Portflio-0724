@@ -1,0 +1,168 @@
+// Featured work: reuses .personal__projects-card for the card itself
+// and adds a description, tech tags and a branded tile for client
+// sites that don't have a screenshot yet.
+
+.featured {
+    padding: 120px 8vw;
+    background-color: #fff;
+}
+
+.featured__intro {
+    max-width: 700px;
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+.featured__card {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 14px;
+
+    h3 {
+        margin-top: 6px;
+    }
+}
+
+.featured__label {
+    text-align: center;
+    font-size: 13px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: $purple;
+}
+
+.featured__description {
+    font-size: 15px;
+    line-height: 1.6;
+    text-align: center;
+}
+
+.featured__tags {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 6px;
+    margin-top: auto;
+    list-style: none;
+}
+
+.featured__tag {
+    font-size: 13px;
+    padding: 4px 10px;
+    border-radius: 20px;
+    background-color: #f2f2f2;
+    color: $slate;
+}
+
+.featured__tile {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    aspect-ratio: 8 / 3;
+    width: 100%;
+    background-color: $slate;
+    color: $lightFont;
+    border-radius: 3px;
+
+    i {
+        font-size: 36px;
+        color: $purple;
+    }
+
+    span {
+        font-size: 14px;
+        font-weight: 600;
+        letter-spacing: 1px;
+        text-transform: uppercase;
+    }
+}
+
+
+.featured__card img {
+    display: block;
+    aspect-ratio: 8 / 3;
+    object-fit: cover;
+    object-position: top;
+}
+
+// Download CV is now a link instead of a link inside a button
+.header .container a.header__btn {
+  text-decoration: none;
+  color: #fff;
+
+  @media (min-width: 1024px) {
+    display: inline-block;
+  }
+}
+
+// Space between About paragraphs
+.about__content + .about__content {
+  margin-top: 16px;
+}
+// Wide card for the personal project, image on the left and text on the right
+.featured__card--wide {
+    width: 100%;
+
+    .featured__body {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    h3,
+    .featured__label,
+    .featured__description {
+        text-align: left;
+    }
+
+    .featured__tags {
+        justify-content: flex-start;
+        margin-top: 0;
+    }
+
+    @media (min-width: 768px) {
+        flex-direction: row;
+        align-items: center;
+        gap: 28px;
+
+        .featured__media {
+            flex: 0 0 55%;
+        }
+    }
+}
+
+.featured__links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 6px;
+}
+
+// Sits above the card's full-size link so both buttons can be clicked
+.featured__button {
+    position: relative;
+    z-index: 11;
+    display: inline-block;
+    padding: 10px 20px;
+    border: 2px solid $purple;
+    border-radius: 14px;
+    font-weight: 700;
+    text-decoration: none;
+    color: #fff;
+    background-color: $purple;
+
+    &--ghost {
+        color: $slate;
+        background-color: transparent;
+        border-color: #d1d5db;
+    }
+
+    &:focus-visible {
+        outline: 3px solid $purple;
+        outline-offset: 2px;
+    }
+}

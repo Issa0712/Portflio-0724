@@ -1136,3 +1136,160 @@ h1 {
 .footer a:hover {
   opacity: 0.7;
 }/*# sourceMappingURL=styles.css.map */
+/* Featured work */
+.featured {
+  padding: 120px 8vw;
+  background-color: #fff;
+}
+
+.featured__intro {
+  max-width: 700px;
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+
+.featured__card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 14px;
+}
+.featured__card h3 {
+  margin-top: 6px;
+}
+
+.featured__label {
+  text-align: center;
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #b708f7;
+}
+
+.featured__description {
+  font-size: 15px;
+  line-height: 1.6;
+  text-align: center;
+}
+
+.featured__tags {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px;
+  margin-top: auto;
+  list-style: none;
+}
+
+.featured__tag {
+  font-size: 13px;
+  padding: 4px 10px;
+  border-radius: 20px;
+  background-color: #f2f2f2;
+  color: #111827;
+}
+
+.featured__tile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  aspect-ratio: 8/3;
+  width: 100%;
+  background-color: #111827;
+  color: white;
+  border-radius: 3px;
+}
+.featured__tile i {
+  font-size: 36px;
+  color: #b708f7;
+}
+.featured__tile span {
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.featured__card img {
+  display: block;
+  aspect-ratio: 8/3;
+  object-fit: cover;
+  object-position: top;
+}
+
+/* Download CV is now a link instead of a link inside a button */
+.header .container a.header__btn {
+  text-decoration: none;
+  color: #fff;
+}
+@media (min-width: 1024px) {
+  .header .container a.header__btn {
+    display: inline-block;
+  }
+}
+
+/* Space between About paragraphs */
+.about__content + .about__content {
+  margin-top: 16px;
+}
+
+/* Wide personal project card */
+.featured__card--wide {
+  width: 100%;
+}
+.featured__card--wide .featured__body {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.featured__card--wide h3,
+.featured__card--wide .featured__label,
+.featured__card--wide .featured__description {
+  text-align: left;
+}
+.featured__card--wide .featured__tags {
+  justify-content: flex-start;
+  margin-top: 0;
+}
+@media (min-width: 768px) {
+  .featured__card--wide {
+    flex-direction: row;
+    align-items: center;
+    gap: 28px;
+  }
+  .featured__card--wide .featured__media {
+    flex: 0 0 55%;
+  }
+}
+
+.featured__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 6px;
+}
+
+.featured__button {
+  position: relative;
+  z-index: 11;
+  display: inline-block;
+  padding: 10px 20px;
+  border: 2px solid #b708f7;
+  border-radius: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  color: #fff;
+  background-color: #b708f7;
+}
+.featured__button--ghost {
+  color: #111827;
+  background-color: transparent;
+  border-color: #d1d5db;
+}
+.featured__button:focus-visible {
+  outline: 3px solid #b708f7;
+  outline-offset: 2px;
+}
